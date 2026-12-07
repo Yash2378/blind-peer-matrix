@@ -1,0 +1,33 @@
+{
+  "source": "themultivac/multivac-evaluation data/peer_matrix (frozen)",
+  "exported_by": "scripts/export_release.py",
+  "files": {
+    "questions.jsonl": {
+      "rows": 198,
+      "sha256": "c36cb3cfda0d6f79c2fd5b55b8e348e76102544a52337408dd0b23ef4441a1ec"
+    },
+    "responses.jsonl": {
+      "rows": 2826,
+      "sha256": "7197d249206a25b7a4bbd574b633be6e27e0fca00555c8a3e46bc7ec9d021636"
+    },
+    "judgments.jsonl": {
+      "rows": 27540,
+      "sha256": "d56690d8f99fa820da3eeaedfd0237647435093dffecbe0ec6b065a1432183a4"
+    },
+    "models.jsonl": {
+      "rows": 55,
+      "sha256": "f17cd900285143b54194cc102084662b421ebf651f2d8c1d2c0117d4fad4509d"
+    }
+  },
+  "counts": {
+    "evaluations": 286,
+    "unique_questions": 198,
+    "models": 55,
+    "models_with_api_id_recorded": 23,
+    "judgment_errors": {
+      "self_judgment_excluded": 2781,
+      "none": 23356,
+      "judge_failure": 1403
+    }
+  }
+}

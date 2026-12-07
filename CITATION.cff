@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+authors:
+  - family-names: "Darji"
+    given-names: "Yash"
+    orcid: "https://orcid.org/0009-0009-6895-842X"
+title: "Blind Peer Matrix: an audited multi-judge LLM evaluation dataset"
+version: 2.0.0
+url: "https://github.com/Yash2378/blind-peer-matrix"
+repository-code: "https://github.com/Yash2378/blind-peer-matrix"
+license: MIT
+keywords:
+  - "LLM evaluation"
+  - "LLM-as-judge"
+  - "self-preference bias"
+  - "evaluation audit"
